@@ -65,7 +65,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## 🛠️ Open-Source GitHub Projects
 
-*(Sorted descending by GitHub Stars_Count)*
+*(Sorted descending by GitHub_Stars_Count)*
 
 - **[Supabase Self-Hosted (`supabase/supabase`) & `pg_net` (`supabase/pg_net`)](https://github.com/supabase/supabase)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   Open-source Firebase alternative combining Deno Edge Functions, PostgreSQL logical replication (`Realtime`), and the `pg_net` async non-blocking HTTP extension for firing webhooks directly from Postgres triggers.
@@ -169,4 +169,4 @@ If you found this curated list helpful, please consider:
 
 ## ⚠️ Disclaimer
 
-This list is curated for educational and architectural reference purposes. Pricing, free tier limits, company valuations, and GitHub Stars_Counts are point-in-time snapshots and may change over time. Always verify current terms and quotas on each provider's official website.
+This list is curated for educational and architectural reference purposes. Pricing, free tier limits, company valuations, and GitHub_Stars_Counts are point-in-time snapshots and may change over time. Always verify current terms and quotas on each provider's official website.

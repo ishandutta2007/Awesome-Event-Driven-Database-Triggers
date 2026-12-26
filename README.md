@@ -65,81 +65,81 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## 🛠️ Open-Source GitHub Projects
 
-*(Sorted descending by GitHub star count)*
+*(Sorted descending by GitHub Stars_Count)*
 
-- **[Supabase Self-Hosted (`supabase/supabase`) & `pg_net` (`supabase/pg_net`)](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
+- **[Supabase Self-Hosted (`supabase/supabase`) & `pg_net` (`supabase/pg_net`)](https://github.com/supabase/supabase)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   Open-source Firebase alternative combining Deno Edge Functions, PostgreSQL logical replication (`Realtime`), and the `pg_net` async non-blocking HTTP extension for firing webhooks directly from Postgres triggers.
 
-- **[PocketBase (`pocketbase/pocketbase`)](https://github.com/pocketbase/pocketbase)** [![GitHub stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers)  
+- **[PocketBase (`pocketbase/pocketbase`)](https://github.com/pocketbase/pocketbase)** [![GitHub_Stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers)  
   Ultra-popular single-binary open-source backend in Go combining embedded SQLite with real-time SSE subscriptions and Go/JavaScript `OnRecordAfterCreate/Update/Delete` lifecycle hooks.
 
-- **[Appwrite (`appwrite/appwrite`)](https://github.com/appwrite/appwrite)** [![GitHub stars](https://img.shields.io/github/stars/appwrite/appwrite?style=social&color=white)](https://github.com/appwrite/appwrite/stargazers)  
+- **[Appwrite (`appwrite/appwrite`)](https://github.com/appwrite/appwrite)** [![GitHub_Stars](https://img.shields.io/github/stars/appwrite/appwrite?style=social&color=white)](https://github.com/appwrite/appwrite/stargazers)  
   Comprehensive self-hosted open-source Backend-as-a-Service (BaaS) featuring Docker-isolated Serverless Functions triggered automatically by database document events, auth events, and CRON schedules.
 
-- **[Hasura GraphQL Engine (`hasura/graphql-engine`)](https://github.com/hasura/graphql-engine)** [![GitHub stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers)  
+- **[Hasura GraphQL Engine (`hasura/graphql-engine`)](https://github.com/hasura/graphql-engine)** [![GitHub_Stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers)  
   Leading open-source engine providing built-in **Event Triggers** that capture `INSERT`, `UPDATE`, and `DELETE` mutations in PostgreSQL/SQL Server via transactional outbox tables and deliver signed HTTP webhooks with retries.
 
-- **[Kestra (`kestra-io/kestra`)](https://github.com/kestra-io/kestra)** [![GitHub stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
+- **[Kestra (`kestra-io/kestra`)](https://github.com/kestra-io/kestra)** [![GitHub_Stars](https://img.shields.io/github/stars/kestra-io/kestra?style=social&color=white)](https://github.com/kestra-io/kestra/stargazers)  
   Open-source, event-driven orchestration and scheduling platform supporting real-time database triggers, CDC stream listeners, and declarative YAML workflows at scale.
 
-- **[OpenFaaS (`openfaas/faas`)](https://github.com/openfaas/faas)** [![GitHub stars](https://img.shields.io/github/stars/openfaas/faas?style=social&color=white)](https://github.com/openfaas/faas/stargazers)  
+- **[OpenFaaS (`openfaas/faas`)](https://github.com/openfaas/faas)** [![GitHub_Stars](https://img.shields.io/github/stars/openfaas/faas?style=social&color=white)](https://github.com/openfaas/faas/stargazers)  
   Popular open-source Functions-as-a-Service (FaaS) framework for Kubernetes enabling teams to deploy event-triggered Python, Go, Node.js, and Rust functions with built-in queue workers.
 
-- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
+- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub_Stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
   Industry-standard open-source durable execution platform orchestrating resilient transactional outbox pollers, multi-database compensation sagas, and stateful event workflows.
 
-- **[Windmill (`windmill-labs/windmill`)](https://github.com/windmill-labs/windmill)** [![GitHub stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
+- **[Windmill (`windmill-labs/windmill`)](https://github.com/windmill-labs/windmill)** [![GitHub_Stars](https://img.shields.io/github/stars/windmill-labs/windmill?style=social&color=white)](https://github.com/windmill-labs/windmill/stargazers)  
   Open-source developer platform and workflow engine that turns scripts (TypeScript, Python, Go, Bash, SQL) into durable event-triggered endpoints, webhook handlers, and background jobs.
 
-- **[Trigger.dev (`triggerdotdev/trigger.dev`)](https://github.com/triggerdotdev/trigger.dev)** [![GitHub stars](https://img.shields.io/github/stars/triggerdotdev/trigger.dev?style=social&color=white)](https://github.com/triggerdotdev/trigger.dev/stargazers)  
+- **[Trigger.dev (`triggerdotdev/trigger.dev`)](https://github.com/triggerdotdev/trigger.dev)** [![GitHub_Stars](https://img.shields.io/github/stars/triggerdotdev/trigger.dev?style=social&color=white)](https://github.com/triggerdotdev/trigger.dev/stargazers)  
   Developer-first open-source background jobs and event-driven task framework for TypeScript featuring zero-timeout durable steps, queues, and real-time run observability.
 
-- **[Debezium (`debezium/debezium`)](https://github.com/debezium/debezium)** [![GitHub stars](https://img.shields.io/github/stars/debezium/debezium?style=social&color=white)](https://github.com/debezium/debezium/stargazers)  
+- **[Debezium (`debezium/debezium`)](https://github.com/debezium/debezium)** [![GitHub_Stars](https://img.shields.io/github/stars/debezium/debezium?style=social&color=white)](https://github.com/debezium/debezium/stargazers)  
   Flagship open-source distributed Change Data Capture (CDC) platform tailing transaction logs (WAL/binlog/oplog) from PostgreSQL, MySQL, MongoDB, Oracle, and SQL Server to emit low-latency row-change events into Kafka, NATS, or HTTP sinks.
 
-- **[ElectricSQL (`electric-sql/electric`)](https://github.com/electric-sql/electric)** [![GitHub stars](https://img.shields.io/github/stars/electric-sql/electric?style=social&color=white)](https://github.com/electric-sql/electric/stargazers)  
+- **[ElectricSQL (`electric-sql/electric`)](https://github.com/electric-sql/electric)** [![GitHub_Stars](https://img.shields.io/github/stars/electric-sql/electric?style=social&color=white)](https://github.com/electric-sql/electric/stargazers)  
   High-performance open-source PostgreSQL sync engine consuming Postgres logical replication streams to push real-time partial-table subsets over HTTP to local-first apps and reactive workers.
 
-- **[Watermill (`ThreeDotsLabs/watermill`)](https://github.com/ThreeDotsLabs/watermill)** [![GitHub stars](https://img.shields.io/github/stars/ThreeDotsLabs/watermill?style=social&color=white)](https://github.com/ThreeDotsLabs/watermill/stargazers)  
+- **[Watermill (`ThreeDotsLabs/watermill`)](https://github.com/ThreeDotsLabs/watermill)** [![GitHub_Stars](https://img.shields.io/github/stars/ThreeDotsLabs/watermill?style=social&color=white)](https://github.com/ThreeDotsLabs/watermill/stargazers)  
   Idiomatic open-source Go library featuring a dedicated **SQL Outbox Forwarder** that tails transactional database outbox tables and publishes guaranteed events to Kafka, NATS, RabbitMQ, or HTTP.
 
-- **[Cloudflare `workerd` (`cloudflare/workerd`)](https://github.com/cloudflare/workerd)** [![GitHub stars](https://img.shields.io/github/stars/cloudflare/workerd?style=social&color=white)](https://github.com/cloudflare/workerd/stargazers)  
+- **[Cloudflare `workerd` (`cloudflare/workerd`)](https://github.com/cloudflare/workerd)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudflare/workerd?style=social&color=white)](https://github.com/cloudflare/workerd/stargazers)  
   The open-source JavaScript/WebAssembly runtime powering Cloudflare Workers—enabling teams to self-host ultra-fast V8 isolate serverless functions for webhook and event processing.
 
-- **[Inngest (`inngest/inngest`)](https://github.com/inngest/inngest)** [![GitHub stars](https://img.shields.io/github/stars/inngest/inngest?style=social&color=white)](https://github.com/inngest/inngest/stargazers)  
+- **[Inngest (`inngest/inngest`)](https://github.com/inngest/inngest)** [![GitHub_Stars](https://img.shields.io/github/stars/inngest/inngest?style=social&color=white)](https://github.com/inngest/inngest/stargazers)  
   Open-source event-driven durable execution engine and local dev server allowing engineers to react to database events with multi-step workflows, concurrency limits, debouncing, and automatic retries.
 
-- **[River (`riverqueue/river`)](https://github.com/riverqueue/river)** [![GitHub stars](https://img.shields.io/github/stars/riverqueue/river?style=social&color=white)](https://github.com/riverqueue/river/stargazers)  
+- **[River (`riverqueue/river`)](https://github.com/riverqueue/river)** [![GitHub_Stars](https://img.shields.io/github/stars/riverqueue/river?style=social&color=white)](https://github.com/riverqueue/river/stargazers)  
   High-performance open-source PostgreSQL-native job queue (`SKIP LOCKED` + `LISTEN/NOTIFY`) in Go allowing triggers or application transactions to enqueue guaranteed background jobs atomically.
 
-- **[PGMQ (`pgmq/pgmq`)](https://github.com/pgmq/pgmq)** [![GitHub stars](https://img.shields.io/github/stars/pgmq/pgmq?style=social&color=white)](https://github.com/pgmq/pgmq/stargazers)  
+- **[PGMQ (`pgmq/pgmq`)](https://github.com/pgmq/pgmq)** [![GitHub_Stars](https://img.shields.io/github/stars/pgmq/pgmq?style=social&color=white)](https://github.com/pgmq/pgmq/stargazers)  
   Lightweight open-source PostgreSQL message queue extension (AWS SQS/RSMQ-inspired) enabling SQL triggers and transactions to push durable messages with visibility timeouts directly inside Postgres.
 
-- **[Restate (`restatedev/restate`)](https://github.com/restatedev/restate)** [![GitHub stars](https://img.shields.io/github/stars/restatedev/restate?style=social&color=white)](https://github.com/restatedev/restate/stargazers)  
+- **[Restate (`restatedev/restate`)](https://github.com/restatedev/restate)** [![GitHub_Stars](https://img.shields.io/github/stars/restatedev/restate?style=social&color=white)](https://github.com/restatedev/restate/stargazers)  
   Lightweight, single-binary open-source durable execution engine written in Rust turning Kafka events, HTTP webhooks, and database mutations into resilient, stateful distributed workflows.
 
-- **[pg-boss (`timgit/pg-boss`)](https://github.com/timgit/pg-boss)** [![GitHub stars](https://img.shields.io/github/stars/timgit/pg-boss?style=social&color=white)](https://github.com/timgit/pg-boss/stargazers)  
+- **[pg-boss (`timgit/pg-boss`)](https://github.com/timgit/pg-boss)** [![GitHub_Stars](https://img.shields.io/github/stars/timgit/pg-boss?style=social&color=white)](https://github.com/timgit/pg-boss/stargazers)  
   Battle-tested open-source Node.js job queue backed by PostgreSQL `SKIP LOCKED`, ideal for transactional outbox and trigger-enqueued background jobs without external brokers.
 
-- **[Svix (`svix/svix-webhooks`)](https://github.com/svix/svix-webhooks)** [![GitHub stars](https://img.shields.io/github/stars/svix/svix-webhooks?style=social&color=white)](https://github.com/svix/svix-webhooks/stargazers)  
+- **[Svix (`svix/svix-webhooks`)](https://github.com/svix/svix-webhooks)** [![GitHub_Stars](https://img.shields.io/github/stars/svix/svix-webhooks?style=social&color=white)](https://github.com/svix/svix-webhooks/stargazers)  
   Open-source enterprise-grade webhook sending service in Rust providing reliable delivery, exponential-backoff retries, cryptographic signing, and rate limiting for outbound database events.
 
-- **[PeerDB (`PeerDB-io/peerdb`)](https://github.com/PeerDB-io/peerdb)** [![GitHub stars](https://img.shields.io/github/stars/PeerDB-io/peerdb?style=social&color=white)](https://github.com/PeerDB-io/peerdb/stargazers)  
+- **[PeerDB (`PeerDB-io/peerdb`)](https://github.com/PeerDB-io/peerdb)** [![GitHub_Stars](https://img.shields.io/github/stars/PeerDB-io/peerdb?style=social&color=white)](https://github.com/PeerDB-io/peerdb/stargazers)  
   Fast, PostgreSQL-native open-source CDC and data-movement engine written in Go streaming high-volume Postgres logical replication slots into ClickHouse, Kafka, S3, and Snowflake.
 
-- **[Convoy (`frain-dev/convoy`)](https://github.com/frain-dev/convoy)** [![GitHub stars](https://img.shields.io/github/stars/frain-dev/convoy?style=social&color=white)](https://github.com/frain-dev/convoy/stargazers)  
+- **[Convoy (`frain-dev/convoy`)](https://github.com/frain-dev/convoy)** [![GitHub_Stars](https://img.shields.io/github/stars/frain-dev/convoy?style=social&color=white)](https://github.com/frain-dev/convoy/stargazers)  
   High-performance open-source webhooks gateway for ingesting, filtering, rate-limiting, and reliably delivering millions of database-driven webhook events.
 
-- **[Sequin (`sequinstream/sequin`)](https://github.com/sequinstream/sequin)** [![GitHub stars](https://img.shields.io/github/stars/sequinstream/sequin?style=social&color=white)](https://github.com/sequinstream/sequin/stargazers)  
+- **[Sequin (`sequinstream/sequin`)](https://github.com/sequinstream/sequin)** [![GitHub_Stars](https://img.shields.io/github/stars/sequinstream/sequin?style=social&color=white)](https://github.com/sequinstream/sequin/stargazers)  
   Modern, high-throughput open-source Change Data Capture (CDC) engine written in Elixir that streams PostgreSQL changes and backfills into Kafka, SQS, NATS, Redis, and HTTP webhooks with exact-once semantics.
 
-- **[Knative Eventing (`knative/eventing`)](https://github.com/knative/eventing)** [![GitHub stars](https://img.shields.io/github/stars/knative/eventing?style=social&color=white)](https://github.com/knative/eventing/stargazers)  
+- **[Knative Eventing (`knative/eventing`)](https://github.com/knative/eventing)** [![GitHub_Stars](https://img.shields.io/github/stars/knative/eventing?style=social&color=white)](https://github.com/knative/eventing/stargazers)  
   CNCF open-source Kubernetes-native serverless runtime and CloudEvents broker routing database CDC events to autoscaling (`0 -> N`) container functions.
 
-- **[Outpost (`hookdeck/outpost`)](https://github.com/hookdeck/outpost)** [![GitHub stars](https://img.shields.io/github/stars/hookdeck/outpost?style=social&color=white)](https://github.com/hookdeck/outpost/stargazers)  
+- **[Outpost (`hookdeck/outpost`)](https://github.com/hookdeck/outpost)** [![GitHub_Stars](https://img.shields.io/github/stars/hookdeck/outpost?style=social&color=white)](https://github.com/hookdeck/outpost/stargazers)  
   Open-source outbound event & webhook delivery infrastructure built for routing database and application events to customer-configured destinations.
 
-- **[PowerSync (`powersync-ja/powersync-service`)](https://github.com/powersync-ja/powersync-service)** [![GitHub stars](https://img.shields.io/github/stars/powersync-ja/powersync-service?style=social&color=white)](https://github.com/powersync-ja/powersync-service/stargazers)  
+- **[PowerSync (`powersync-ja/powersync-service`)](https://github.com/powersync-ja/powersync-service)** [![GitHub_Stars](https://img.shields.io/github/stars/powersync-ja/powersync-service?style=social&color=white)](https://github.com/powersync-ja/powersync-service/stargazers)  
   Open-source sync layer bridging PostgreSQL and MongoDB change streams directly into client-side SQLite databases for instant offline-first mobile and web reactivity.
 
 ---
@@ -169,4 +169,4 @@ If you found this curated list helpful, please consider:
 
 ## ⚠️ Disclaimer
 
-This list is curated for educational and architectural reference purposes. Pricing, free tier limits, company valuations, and GitHub star counts are point-in-time snapshots and may change over time. Always verify current terms and quotas on each provider's official website.
+This list is curated for educational and architectural reference purposes. Pricing, free tier limits, company valuations, and GitHub Stars_Counts are point-in-time snapshots and may change over time. Always verify current terms and quotas on each provider's official website.

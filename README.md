@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas Triggers](https://mongodb.com)**  
-
-  Serverless event-driven execution engine built into MongoDB Atlas reacting in real time to document `insert`, `update`, `delete`, and `replace` change streams as well as scheduled CRON events.
-
-
-
-- **[Supabase Edge Functions & Database Webhooks](https://supabase.com)**  
-
-  Globally distributed Deno/TypeScript serverless runtime paired with asynchronous PostgreSQL triggers (`pg_net`) to fire HTTP webhooks and background jobs on table changes.
-
-
-
-- **[Firebase Cloud Functions (Firestore & Realtime DB Triggers)](https://google.com)**  
-
-  Serverless event-driven compute framework executing Node.js/Python handlers automatically on Cloud Firestore document writes, Realtime Database events, and Auth user lifecycle triggers.
-
-
-
-- **[AWS Lambda (with DynamoDB Streams, RDS & EventBridge Pipes)](https://amazon.com)**  
-
-  Industry-benchmark serverless compute service consuming ordered database change streams, Aurora triggers, and EventBridge Pipes with automatic scaling and dead-letter queues.
-
-
-
-- **[Cloudflare Workers (with D1, Queues & Workflows)](https://cloudflare.com)**  
-
-  Ultra-low-latency V8 isolate edge runtime integrating Cloudflare D1 SQLite databases, durable multi-step Cloudflare Workflows, and guaranteed-delivery Queues.
-
-
-
-- **[Inngest Cloud](https://inngest.com)**  
-
-  Event-driven durable workflow platform enabling developers to fan out database change events into multi-step, rate-limited, automatically retried TypeScript and Python functions.
-
-
-
-- **[Trigger.dev Cloud](https://trigger.dev)**  
-
-  Managed background-jobs and event-driven workflow platform executing long-running TypeScript tasks triggered by database webhooks, Supabase/Prisma hooks, and scheduled intervals.
-
-
-
-- **[Temporal Cloud](https://temporal.io)**  
-
-  Mission-critical durable execution service guaranteeing fault-tolerant, stateful multi-service sagas and transactional outbox workflows across distributed databases.
-
-
-
-- **[Hasura Cloud (Hasura Event Triggers & DDN)](https://hasura.io)**  
-
-  Instant GraphQL and data-delivery engine featuring atomic, guaranteed-delivery HTTP Event Triggers on PostgreSQL, SQL Server, and MySQL row mutations.
-
-
-
-- **[Hookdeck](https://hookdeck.com)**  
-
-  Event gateway and asynchronous message queue buffering, filtering, transforming, and reliably delivering database webhooks to downstream serverless consumers with dead-letter recovery.
+| Product | Description | Pricing (Starting Paid Tier) | Free Tier Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[AWS Lambda (with DynamoDB Streams, RDS & EventBridge Pipes)](https://amazon.com)** | Industry-benchmark serverless compute service consuming ordered database change streams, Aurora triggers, and EventBridge Pipes with automatic scaling and dead-letter queues. | $0.20 per 1M requests + $0.0000166667 per GB-second (x86) | 1M requests/mo, 400,000 GB-seconds compute/mo, 100 GB HTTP response streaming/mo (permanent) | ~$2.3T+ market cap (Amazon) / $100B+ AWS annual revenue |
+| **[Firebase Cloud Functions (Firestore & Realtime DB Triggers)](https://google.com)** | Serverless event-driven compute framework executing Node.js/Python handlers automatically on Cloud Firestore document writes, Realtime Database events, and Auth user lifecycle triggers. | Blaze pay-as-you-go: $0.40 per 1M invocations (after free quota) | Requires Blaze plan; 2M invocations/mo, 400,000 GB-seconds, 200,000 GHz-seconds, 5 GB egress/mo | ~$2.2T+ market cap (Alphabet/Google) / $350B+ annual revenue |
+| **[Cloudflare Workers (with D1, Queues & Workflows)](https://cloudflare.com)** | Ultra-low-latency V8 isolate edge runtime integrating Cloudflare D1 SQLite databases, durable multi-step Cloudflare Workflows, and guaranteed-delivery Queues. | $5/mo (Workers Paid plan: 10M requests/mo included) | 100,000 requests/day, 10 ms CPU time/invocation, 128 MB RAM, 100 Workers | ~$40B+ market cap / $1.7B+ annual revenue |
+| **[MongoDB Atlas Triggers](https://mongodb.com)** | Serverless event-driven execution engine built into MongoDB Atlas reacting in real time to document `insert`, `update`, `delete`, and `replace` change streams as well as scheduled CRON events. | $2.00 per 1M requests (first 25M) + $10 per 500 runtime hours | 50,000 requests/day, 25 compute hours/day, 0.5 GB data transfer/day (shared per project) | ~$25B+ market cap / $2B+ annual revenue |
+| **[Temporal Cloud](https://temporal.io)** | Mission-critical durable execution service guaranteeing fault-tolerant, stateful multi-service sagas and transactional outbox workflows across distributed databases. | $50 per 1M Actions + active/retained storage per GB-hour | $150 free trial credits for 90 days + $5/mo recurring usage credit & $5/mo support credit (Developer plan) | $12.55B valuation / $250M+ ARR |
+| **[Supabase Edge Functions & Database Webhooks](https://supabase.com)** | Globally distributed Deno/TypeScript serverless runtime paired with asynchronous PostgreSQL triggers (`pg_net`) to fire HTTP webhooks and background jobs on table changes. | $25/mo (Pro plan: 2M invocations/mo included, then $2 per 1M) | 500,000 invocations/mo, 100 functions, 256 MB RAM, 150s wall-clock limit | $10.5B valuation / $250M+ ARR |
+| **[Hasura Cloud (Hasura Event Triggers & DDN)](https://hasura.io)** | Instant GraphQL and data-delivery engine featuring atomic, guaranteed-delivery HTTP Event Triggers on PostgreSQL, SQL Server, and MySQL row mutations. | Pay-as-you-go (Professional): hourly project runtime + $0.13/GB data passthrough | 3M API requests/mo, 100 MB data passthrough/mo, 3 projects, 2 data sources/project | $1B+ valuation / $40M+ ARR |
+| **[Inngest Cloud](https://inngest.com)** | Event-driven durable workflow platform enabling developers to fan out database change events into multi-step, rate-limited, automatically retried TypeScript and Python functions. | $99/mo (Pro plan) | 50,000 executions/mo, 500,000 events/mo, 5 concurrent steps, 5 seats, 24h log retention | $100M–$250M est. valuation / ~$34M funding |
+| **[Trigger.dev Cloud](https://trigger.dev)** | Managed background-jobs and event-driven workflow platform executing long-running TypeScript tasks triggered by database webhooks, Supabase/Prisma hooks, and scheduled intervals. | $10/mo (Hobby plan) | $5/mo free compute credits, 20 concurrent runs, unlimited tasks, 5 team members, 1-day log retention | $41M–$170M est. valuation / ~$2.7M ARR |
+| **[Hookdeck](https://hookdeck.com)** | Event gateway and asynchronous message queue buffering, filtering, transforming, and reliably delivering database webhooks to downstream serverless consumers with dead-letter recovery. | $39/mo (Team plan for Event Gateway) | 10,000 events/mo, 3-day event retention, 1 user seat, 5 events/sec throughput | <$5M est. valuation / ~$880K ARR ($5.5M funding) |
 
 
 
